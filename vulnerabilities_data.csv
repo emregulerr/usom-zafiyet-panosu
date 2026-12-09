@@ -1,4 +1,12 @@
 Başlık,Etiketler,Tarih
+tr-26-1724-hitachi-oklu-rn-gvenlik-bildirimi,hitachi,2026-12-09 08:32:06.136021
+tr-26-1723-misp-gvenlik-zafiyeti,misp,2026-12-09 08:27:28.722983
+tr-26-1722-mozilla-thunderbird-gvenlik-bildirimi,thunderbird,2026-12-09 08:16:24.136541
+tr-26-1721-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-12-09 07:11:41.460584
+tr-26-1720-hp-advance-gvenlik-bildirimi,hp,2026-12-09 07:10:25.41331
+tr-26-1719-siemens-oklu-rn-gvenlik-bildirimi,polarion,2026-12-09 07:07:22.531216
+tr-26-1718-adobe-acrobat-reader-gvenlik-bildirimi-,acrobat,2026-12-09 07:00:50.258997
+tr-26-1717-mozilla-firefox-gvenlik-bildirimi,firefox,2026-12-09 06:58:20.216614
 tr-26-1714-seiko-epson-gvenlik-bildirimi,epson,2026-12-08 07:26:45.617306
 tr-26-1713-jetbrains-youtrack-gvenlik-bildirimi,jetbrains,2026-12-08 07:18:00.569276
 tr-26-1712-misp-gvenlik-zafiyeti,misp-amp-039-s,2026-12-08 07:16:06.816454
@@ -526,17 +534,3 @@ tr-26-1055-schneider-electric-gvenlik-bildirimi,cwe-88,2026-09-10 07:19:28.80759
 tr-26-1054-hpe-aruba-networking-oklu-rn-gvenlik-bildirimi,cppm,2026-09-10 07:15:40.576755
 tr-26-1053-amazon-aws-labs-gvenlik-bildirimi,amazon,2026-09-10 07:12:07.810771
 tr-26-1052-dell-oklu-rn-gvenlik-bildirimi,dell,2026-09-10 07:10:20.107862
-tr-26-1050-adobe-photoshop-gvenlik-bildirimi-,photoshop,2026-09-09 13:33:58.207618
-tr-26-1049-ivanti-neurons-gvenlik-bildirimi,ivanti,2026-09-09 13:32:32.177009
-tr-26-1048-microsoft-active-directory-gvenlik-bildirimi,directory,2026-09-09 13:31:26.719743
-tr-26-1047-skype-gvenlik-bildirimi,skype,2026-09-09 13:29:15.597522
-tr-26-1046-n8n-gvenlik-zafiyeti,n8n,2026-09-09 13:27:50.603268
-tr-26-1045-adobe-acrobat-reader-gvenlik-bildirimi-,acrobat,2026-09-09 13:27:12.419586
-tr-26-1044-netis-nx10-gvenlik-zafiyeti,netis,2026-09-09 13:25:10.471516
-tr-26-1043-adobe-coldfusion-gvenlik-bildirimi-,coldfusion,2026-09-09 13:23:11.878322
-tr-26-1042-dell-scg-gvenlik-bildirimi,dell,2026-09-09 13:22:07.073101
-tr-26-1041-fortinet-oklu-rn-gvenlik-bildirimi,fortinet,2026-09-09 13:18:51.201404
-tr-26-1040-microsoft-windows-gvenlik-bildirimi,windows,2026-09-09 13:15:24.273882
-tr-26-1039-opentelemetry-gvenlik-bildirimi-,opentelemetry,2026-09-09 13:11:39.923945
-tr-26-1038-okta-verifyhyperdrive-agent-gvenlik-bildirimi,okta,2026-09-09 13:10:04.207757
-tr-26-1037-microsoft-oklu-rn-gvenlik-bildirimi,microsoft,2026-09-09 13:07:34.730266
