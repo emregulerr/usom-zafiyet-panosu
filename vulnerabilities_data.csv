@@ -1,4 +1,8 @@
 Başlık,Etiketler,Tarih
+tr-26-1732-papercut-ngmf-gvenlik-bildirimi,papercut,2026-12-10 10:24:13.923528
+tr-26-1731-palo-alto-networks-pan-os-gvenlik-bildirimi,palo,2026-12-10 10:19:15.721754
+tr-26-1730-nginx-gvenlik-bildirimi,nginx,2026-12-10 10:13:15.724682
+tr-26-1728-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-12-10 07:06:29.32517
 tr-26-1724-hitachi-oklu-rn-gvenlik-bildirimi,hitachi,2026-12-09 08:32:06.136021
 tr-26-1723-misp-gvenlik-zafiyeti,misp,2026-12-09 08:27:28.722983
 tr-26-1722-mozilla-thunderbird-gvenlik-bildirimi,thunderbird,2026-12-09 08:16:24.136541
@@ -509,7 +513,6 @@ tr-26-1090-espnet-gvenlik-zafiyeti,espnet,2026-09-14 07:20:41.405681
 tr-26-1089-arduino-mikrodenetleyici-gvenlik-zafiyeti,arduino,2026-09-14 07:18:00.967638
 tr-26-1088-microchip-techology-oklu-rn-gvenlik-bildirimi,microchip,2026-09-14 07:08:55.210733
 tr-26-1087-microsoft-edge-gvenlik-bildirimi,edge,2026-09-14 07:02:20.097825
-tr-26-1086-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-09-14 07:00:38.311087
 tr-26-1085-linux-kernel-gvenlik-bildirimi,kernel,2026-09-14 06:59:43.518262
 tr-26-1078-red-hat-keycloak-gvenlik-bildirimi,keycloak,2026-09-11 07:41:54.313838
 tr-26-1077-traefik-gvenlik-zafiyeti,traefik,2026-09-11 07:39:32.865188
@@ -525,12 +528,3 @@ tr-26-1068-netskope-gvenlik-bildirimi,netskope,2026-09-11 07:00:23.802766
 tr-26-1067-suricata-gvenlik-zafiyeti,suricata,2026-09-11 06:58:23.309298
 tr-26-1066-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-09-11 06:56:27.712253
 tr-26-1065-ibm-oklu-rn-gvenlik-bildirimi,ibm,2026-09-11 06:55:32.110683
-tr-26-1060-vlc-media-player-gvenlik-bildirimi,vlc,2026-09-10 07:28:40.59813
-tr-26-1059-linux-kernel-gvenlik-bildirimi,kernel,2026-09-10 07:24:30.011017
-tr-26-1058-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-09-10 07:23:51.497486
-tr-26-1057-open-webui-gvenlik-bildirimi,webui,2026-09-10 07:22:56.716969
-tr-26-1056-palo-alto-pan-os-gvenlik-bildirimi-,palo,2026-09-10 07:21:35.905081
-tr-26-1055-schneider-electric-gvenlik-bildirimi,cwe-88,2026-09-10 07:19:28.807592
-tr-26-1054-hpe-aruba-networking-oklu-rn-gvenlik-bildirimi,cppm,2026-09-10 07:15:40.576755
-tr-26-1053-amazon-aws-labs-gvenlik-bildirimi,amazon,2026-09-10 07:12:07.810771
-tr-26-1052-dell-oklu-rn-gvenlik-bildirimi,dell,2026-09-10 07:10:20.107862
