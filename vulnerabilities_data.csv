@@ -1,4 +1,10 @@
 Başlık,Etiketler,Tarih
+tr-26-1742-microsoft-gvenlik-bildirimi,microsoft,2026-12-11 07:54:56.101845
+tr-26-1741-inhand-networks-er805ir302-gvenlik-bildirimi,inhand,2026-12-11 07:52:02.141027
+tr-26-1740-devolutions-powershell-universal-gvenlik-bildirimi,devolutions,2026-12-11 07:45:19.612654
+tr-26-1739-xiaomi-mi-router-gvenlik-bildirimi,xiaomi,2026-12-11 06:51:08.945564
+tr-26-1738-citrix-netscaler-gvenlik-bildirimi,citrix,2026-12-11 06:48:50.017505
+tr-26-1737-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-12-11 06:42:22.34205
 tr-26-1732-papercut-ngmf-gvenlik-bildirimi,papercut,2026-12-10 10:24:13.923528
 tr-26-1731-palo-alto-networks-pan-os-gvenlik-bildirimi,palo,2026-12-10 10:19:15.721754
 tr-26-1730-nginx-gvenlik-bildirimi,nginx,2026-12-10 10:13:15.724682
@@ -513,18 +519,5 @@ tr-26-1090-espnet-gvenlik-zafiyeti,espnet,2026-09-14 07:20:41.405681
 tr-26-1089-arduino-mikrodenetleyici-gvenlik-zafiyeti,arduino,2026-09-14 07:18:00.967638
 tr-26-1088-microchip-techology-oklu-rn-gvenlik-bildirimi,microchip,2026-09-14 07:08:55.210733
 tr-26-1087-microsoft-edge-gvenlik-bildirimi,edge,2026-09-14 07:02:20.097825
+tr-26-1086-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-09-14 07:00:38.311087
 tr-26-1085-linux-kernel-gvenlik-bildirimi,kernel,2026-09-14 06:59:43.518262
-tr-26-1078-red-hat-keycloak-gvenlik-bildirimi,keycloak,2026-09-11 07:41:54.313838
-tr-26-1077-traefik-gvenlik-zafiyeti,traefik,2026-09-11 07:39:32.865188
-tr-26-1076-tesseract-ocr-gvenlik-zafiyeti,tesseract,2026-09-11 07:38:33.875241
-tr-26-1075-dell-thinos-10-gvenlik-bildirimi,dell,2026-09-11 07:36:34.228875
-tr-26-1074-filerun-gvenlik-zafiyeti,filerun,2026-09-11 07:34:05.504541
-tr-26-1073-cpanel-configserver-security-firewall-csf-gvenlik-bildirimi,csf,2026-09-11 07:31:49.509941
-tr-26-1072-tp-link-deco-be11000-gvenlik-bildirimi,deco,2026-09-11 07:10:16.605315
-tr-26-1071-national-instruments-ni-systemlinkserver-gvenlik-bildirimi,systemlink,2026-09-11 07:07:54.090121
-tr-26-1070-omada-controller-gvenlik-bildirimi,omada,2026-09-11 07:04:21.440636
-tr-26-1069-geovision-gv-lpc2211-gvenlik-bildirimi,geovision,2026-09-11 07:02:12.248398
-tr-26-1068-netskope-gvenlik-bildirimi,netskope,2026-09-11 07:00:23.802766
-tr-26-1067-suricata-gvenlik-zafiyeti,suricata,2026-09-11 06:58:23.309298
-tr-26-1066-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-09-11 06:56:27.712253
-tr-26-1065-ibm-oklu-rn-gvenlik-bildirimi,ibm,2026-09-11 06:55:32.110683
