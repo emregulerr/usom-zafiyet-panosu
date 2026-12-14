@@ -1,4 +1,10 @@
 Başlık,Etiketler,Tarih
+tr-26-1750-node-version-manager-nvm-gvenlik-zafiyeti,nvm,2026-12-14 07:57:43.044173
+tr-26-1749-glpi-gvenlik-bildirimi,glpi,2026-12-14 07:46:37.223378
+tr-26-1748-red-hat-quarkus-http-security-gvenlik-zafiyeti,quarkus,2026-12-14 07:45:04.582148
+tr-26-1747-amazon-aws-gvenlik-bildirimi,aws,2026-12-14 07:40:48.763884
+tr-26-1746-wireshark-gvenlik-zafiyeti,pdu,2026-12-14 07:34:23.518133
+tr-26-1745-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-12-14 07:22:54.319678
 tr-26-1742-microsoft-gvenlik-bildirimi,microsoft,2026-12-11 07:54:56.101845
 tr-26-1741-inhand-networks-er805ir302-gvenlik-bildirimi,inhand,2026-12-11 07:52:02.141027
 tr-26-1740-devolutions-powershell-universal-gvenlik-bildirimi,devolutions,2026-12-11 07:45:19.612654
@@ -512,12 +518,3 @@ tr-26-1097-gimp-gnu-image-manipulation-program-gvenlik-bildirimi,gimp,2026-09-15
 tr-26-1096-d-link-oklu-rn-gvenlik-bildirimi,d-link,2026-09-15 07:26:05.261172
 tr-26-1095-ibm-oklu-rn-gvenlik-bildirimi,ibm,2026-09-15 07:23:10.774777
 tr-26-1094-apple-gvenlik-bildirimi,macos,2026-09-15 07:17:46.702146
-tr-26-1093-openstack-ironickeystone-gvenlik-bildirimi,openstack,2026-09-14 07:48:13.703673
-tr-26-1092-google-cloud-gemini-gvenlik-bildirimi,google,2026-09-14 07:45:12.322696
-tr-26-1091-citrix-workspace-gvenlik-bildirimi,citrix,2026-09-14 07:23:29.997263
-tr-26-1090-espnet-gvenlik-zafiyeti,espnet,2026-09-14 07:20:41.405681
-tr-26-1089-arduino-mikrodenetleyici-gvenlik-zafiyeti,arduino,2026-09-14 07:18:00.967638
-tr-26-1088-microchip-techology-oklu-rn-gvenlik-bildirimi,microchip,2026-09-14 07:08:55.210733
-tr-26-1087-microsoft-edge-gvenlik-bildirimi,edge,2026-09-14 07:02:20.097825
-tr-26-1086-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-09-14 07:00:38.311087
-tr-26-1085-linux-kernel-gvenlik-bildirimi,kernel,2026-09-14 06:59:43.518262
