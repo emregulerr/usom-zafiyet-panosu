@@ -1,4 +1,12 @@
 Başlık,Etiketler,Tarih
+tr-26-1759-apache-cxf-gvenlik-zafiyeti,apache,2026-12-15 12:11:17.655272
+tr-26-1758-mit-krb5-kerberos-5-gvenlik-zafiyeti,krb5,2026-12-15 11:56:25.908741
+tr-26-1757-baarai-artex-gvenlik-zafiyeti,artex,2026-12-15 11:41:22.711215
+tr-26-1756-evga-precision-x1-gvenlik-bildirimi,evga,2026-12-15 11:39:08.660899
+tr-26-1755-trellix-hx-console-gvenlik-bildirimi,trellix,2026-12-15 11:35:42.824403
+tr-26-1754-pandora-itsm-gvenlik-bildirimi,pandora,2026-12-15 11:32:03.974006
+tr-26-1753-dell-inventory-collector-client-gvenlik-bildirimi,dell,2026-12-15 11:27:32.31082
+tr-26-1752-apple-gvenlik-zafiyeti,macos,2026-12-15 11:25:20.225048
 tr-26-1750-node-version-manager-nvm-gvenlik-zafiyeti,nvm,2026-12-14 07:57:43.044173
 tr-26-1749-glpi-gvenlik-bildirimi,glpi,2026-12-14 07:46:37.223378
 tr-26-1748-red-hat-quarkus-http-security-gvenlik-zafiyeti,quarkus,2026-12-14 07:45:04.582148
@@ -510,11 +518,3 @@ tr-26-1105-google-androidpixel-gvenlik-bildirimi,vp9decodeframetag,2026-09-16 07
 tr-26-1104-hpe-networking-edgeconnect-sd-wan-gvenlik-bildirimi,hpe,2026-09-16 07:08:26.80633
 tr-26-1103-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-09-16 07:06:02.092549
 tr-26-1102-mozilla-firefox-gvenlik-bildirimi,firefox,2026-09-16 07:04:48.981267
-tr-26-1101-logitech-logi-options-gvenlik-zafiyeti,logitech,2026-09-15 08:16:25.460439
-tr-26-1100-ffmpeg-gvenlik-zafiyeti,ffmpeg,2026-09-15 08:15:08.320886
-tr-26-1099-zscaler-gvenlik-zafiyeti,zscaler,2026-09-15 08:12:21.102665
-tr-26-1098-misp-gvenlik-zafiyeti,misp,2026-09-15 08:08:38.772408
-tr-26-1097-gimp-gnu-image-manipulation-program-gvenlik-bildirimi,gimp,2026-09-15 07:33:01.698356
-tr-26-1096-d-link-oklu-rn-gvenlik-bildirimi,d-link,2026-09-15 07:26:05.261172
-tr-26-1095-ibm-oklu-rn-gvenlik-bildirimi,ibm,2026-09-15 07:23:10.774777
-tr-26-1094-apple-gvenlik-bildirimi,macos,2026-09-15 07:17:46.702146
