@@ -1,4 +1,8 @@
 Başlık,Etiketler,Tarih
+tr-26-1764-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-12-16 07:33:46.141836
+tr-26-1763-xwiki-gvenlik-bildirimi,xwiki,2026-12-16 07:31:14.09925
+tr-26-1762-opentext-identity-manager-idm-gvenlik-bildirimi,opentext,2026-12-16 07:27:51.564434
+tr-26-1761-oracle-oklu-rn-gvenlik-bildirimi,oracle,2026-12-16 07:24:13.002339
 tr-26-1759-apache-cxf-gvenlik-zafiyeti,apache,2026-12-15 12:11:17.655272
 tr-26-1758-mit-krb5-kerberos-5-gvenlik-zafiyeti,krb5,2026-12-15 11:56:25.908741
 tr-26-1757-baarai-artex-gvenlik-zafiyeti,artex,2026-12-15 11:41:22.711215
@@ -506,15 +510,3 @@ tr-26-1117-advantech-oklu-rn-gvenlik-biildirimi,advantech,2026-09-17 07:14:43.80
 tr-26-1116-acer-agent-service-gvenlik-bildirimi,acer,2026-09-17 07:09:01.256521
 tr-26-1115-apache-nifizookeeper-gvenlik-bildirimi,apache,2026-09-17 07:06:29.880917
 tr-26-1114-linux-kernel-gvenlik-bildirimi,kernel,2026-09-17 07:02:39.140697
-tr-26-1113-arista-eos-gvenlik-bildirimi,arista,2026-09-16 07:36:26.313141
-tr-26-1112-freerdp-gvenlik-zafiyeti,freerdp,2026-09-16 07:33:37.226046
-tr-26-1111-tornado-framework-gvenlik-zafiyeti,tornado,2026-09-16 07:30:27.705427
-tr-26-1110-misp-gvenlik-zafiyeti,misp,2026-09-16 07:27:52.63156
-tr-26-1109-dell-wyse-management-suite-gvenlik-bildirimi,dell,2026-09-16 07:26:38.710433
-tr-26-1108-gitlab-ceee-gvenlik-bildirimi-,gitlab,2026-09-16 07:25:27.001954
-tr-26-1107-google-chrome-gvenlik-bildirimi,chrome,2026-09-16 07:22:15.281239
-tr-26-1106-ibm-oklu-rn-gvenlik-bildirimi,ibm,2026-09-16 07:18:20.111323
-tr-26-1105-google-androidpixel-gvenlik-bildirimi,vp9decodeframetag,2026-09-16 07:16:49.854267
-tr-26-1104-hpe-networking-edgeconnect-sd-wan-gvenlik-bildirimi,hpe,2026-09-16 07:08:26.80633
-tr-26-1103-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-09-16 07:06:02.092549
-tr-26-1102-mozilla-firefox-gvenlik-bildirimi,firefox,2026-09-16 07:04:48.981267
