@@ -1,4 +1,14 @@
 Başlık,Etiketler,Tarih
+tr-26-1774-siemens-software-center-gvenlik-bildirimi,siemens,2026-12-17 07:20:16.126071
+tr-26-1773-sonicwall-email-security-gvenlik-bildirimi,sonicwall,2026-12-17 07:17:00.04417
+tr-26-1772-cisco-oklu-rn-gvenlik-bildirimi,cisco,2026-12-17 07:10:01.155118
+tr-26-1771-sqlite-gvenlik-zafiyeti,sqlite,2026-12-17 07:04:27.809104
+tr-26-1770-bitdefender-endpoint-security-gvenlik-bildirimi,bitdefender,2026-12-17 07:02:45.965074
+tr-26-1769-microchip-techology-oklu-rn-gvenlik-bildirimi,microchip,2026-12-17 06:59:38.910561
+tr-26-1768-amazon-aws-gvenlik-bildirimi,aws,2026-12-17 06:55:02.115892
+tr-26-1767-ffmpeg-gvenlik-zafiyeti,ffmpeg,2026-12-17 06:52:51.088134
+tr-26-1766-qemu-gvenlik-zafiyeti,qemu-amp-039-s,2026-12-17 06:50:39.751144
+tr-26-1765-linux-kernel-gvenlik-bildirimi,kernel,2026-12-17 06:46:03.413781
 tr-26-1764-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-12-16 07:33:46.141836
 tr-26-1763-xwiki-gvenlik-bildirimi,xwiki,2026-12-16 07:31:14.09925
 tr-26-1762-opentext-identity-manager-idm-gvenlik-bildirimi,opentext,2026-12-16 07:27:51.564434
@@ -491,14 +501,3 @@ tr-26-1138-imagemagick-gvenlik-zafiyeti,imagemagick,2026-09-21 07:20:29.673767
 tr-26-1137-ibm-oklu-rn-gvenlik-bildirimi,ibm,2026-09-21 07:18:53.18192
 tr-26-1136-suricata-gvenlik-zafiyeti,suricata,2026-09-21 07:17:34.236629
 tr-26-1135-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-09-21 07:16:34.316274
-tr-26-1132-mitsubishi-electric-gvenlik-bildirimi,mitsubishi,2026-09-18 07:12:47.95651
-tr-26-1131-nasa-cryptolib-gvenlik-zafiyeti,nasa,2026-09-18 07:11:26.610488
-tr-26-1130-misp-gvenlik-zafiyeti,misp,2026-09-18 07:08:04.404466
-tr-26-1129-zohocorp-manageengine-datasecurity-plus-gvenlik-bildirimi,manageengine,2026-09-18 07:06:50.901935
-tr-26-1128-grav-cms-gvenlik-zafiyeti,grav,2026-09-18 07:02:34.071976
-tr-26-1127-acer-system-monitoring-gvenlik-bildirimi,acer,2026-09-18 07:01:01.949687
-tr-26-1126-traccar-gvenlik-zafiyeti,traccar,2026-09-18 06:59:26.701348
-tr-26-1125-solarwinds-access-rights-manager-gvenlik-bildirimi,solarwinds,2026-09-18 06:56:40.755766
-tr-26-1124-dell-oklu-bileen-gvenlik-bildirimi,dell,2026-09-18 06:54:01.773061
-tr-26-1123-verizon-cloud-gvenlik-zafiyeti,verizon,2026-09-18 06:51:14.401565
-tr-26-1122-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-09-18 06:46:38.007108
