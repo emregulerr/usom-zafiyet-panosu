@@ -1,4 +1,10 @@
 Başlık,Etiketler,Tarih
+tr-26-1806-edimax-br-6428ns-gvenlik-zafiyeti,edimax,2026-12-23 07:09:58.400114
+tr-26-1805-gl-inet-oklu-rn-gvenlik-zafiyeti,gl-inet,2026-12-23 07:08:21.115726
+tr-26-1804-apache-oklu-rn-gvenlik-zafiyeti,apache,2026-12-23 07:06:50.756971
+tr-26-1803-dell-oklu-rn-gvenlik-bildirimi,dell,2026-12-23 07:04:52.224345
+tr-26-1802-grafana-gvenlik-bildirimi,grafana,2026-12-23 07:02:59.553845
+tr-26-1801-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-12-23 07:01:38.394525
 tr-26-1799-posit-pbc-gvenlik-zafiyeti,posit,2026-12-22 07:31:40.538884
 tr-26-1798-tp-link-kasa-ep25-gvenlik-zafiyeti,ep25,2026-12-22 07:25:56.917192
 tr-26-1797-apache-roller-gvenlik-zafiyeti,apache,2026-12-22 07:20:52.890594
@@ -485,11 +491,3 @@ tr-26-1176-zitadel-gvenlik-zafiyeti,zitadel,2026-09-25 10:16:43.576185
 tr-26-1175-docmost-gvenlik-bildirimi-,docmost,2026-09-25 10:14:40.310376
 tr-26-1174-apache-airflowqpid-gvenlik-bildirimi,apache,2026-09-25 10:13:20.410194
 tr-26-1173-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-09-25 10:09:48.324881
-tr-26-1168-zohocorp-manageengine-gvenlik-bildirimi,zohocorp,2026-09-24 08:08:00.517115
-tr-26-1167-apache-tomcat-gvenlik-bildirimi,apache,2026-09-24 08:06:16.805508
-tr-26-1166-red-hat-oklu-rn-gvenlik-bildirimi,openshift,2026-09-24 08:04:06.009399
-tr-26-1165-microsoft-outlook-gvenlik-bildirimi,outlook,2026-09-24 07:58:36.35196
-tr-26-1164-claris-filemaker-gvenlik-bildirimi,filemaker,2026-09-24 07:20:16.017733
-tr-26-1163-red-hat-ansible-gvenlik-bildirimi,ansible,2026-09-24 07:16:05.999466
-tr-26-1162-ibm-datastage-on-cloud-pak-gvenlik-bildirimi,ibm,2026-09-24 07:13:54.612246
-tr-26-1161-papercut-ngmf-gvenlik-bildirimi,papercut,2026-09-24 07:03:56.115054
