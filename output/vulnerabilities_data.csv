@@ -1,4 +1,8 @@
 Başlık,Etiketler,Tarih
+tr-26-1814-open-webui-gvenlik-bildirimi,webui,2026-12-24 08:02:11.791238
+tr-26-1813-dell-oklu-rn-gvenlik-bildirimi,dell,2026-12-24 07:10:36.938683
+tr-26-1812-nltk-gvenlik-zafiyeti,nltk,2026-12-24 07:09:40.026615
+tr-26-1811-ibm-oklu-rn-gvenlik-bildirimi,ibm,2026-12-24 07:06:08.422079
 tr-26-1806-edimax-br-6428ns-gvenlik-zafiyeti,edimax,2026-12-23 07:09:58.400114
 tr-26-1805-gl-inet-oklu-rn-gvenlik-zafiyeti,gl-inet,2026-12-23 07:08:21.115726
 tr-26-1804-apache-oklu-rn-gvenlik-zafiyeti,apache,2026-12-23 07:06:50.756971
@@ -480,14 +484,3 @@ tr-26-1187-rabbitmq-gvenlik-zafiyeti,rabbitmq,2026-09-28 07:26:58.750754
 tr-26-1186-netty-project-gvenlik-zafiyeti,netty,2026-09-28 07:23:42.144
 tr-26-1185-flowise-ai-gvenlik-zafiyeti,flowise,2026-09-28 07:22:00.816074
 tr-26-1184-linux-kernel-gvenlik-bildirimi,kernel,2026-09-28 07:20:49.505998
-tr-26-1183-honeywell-pd45-industrial-printer-gvenlik-zafiyeti,honeywell,2026-09-25 10:33:26.391346
-tr-26-1182-ibm-oklu-rn-gvenlik-bildirimi,ibm,2026-09-25 10:30:32.306292
-tr-26-1181-linux-kernel-gvenlik-bildirimi,kernel,2026-09-25 10:29:31.586095
-tr-26-1180-botslab-g980h-gvenlik-zafiyeti,botslab,2026-09-25 10:28:33.232137
-tr-26-1179-logto-gvenlik-zafiyeti,logto,2026-09-25 10:22:05.59522
-tr-26-1178-red-hat-keycloak-gvenlik-bildirimi,keycloak,2026-09-25 10:20:20.958207
-tr-26-1177-genetec-security-center-gvenlik-bildirimi,genetec,2026-09-25 10:19:08.851056
-tr-26-1176-zitadel-gvenlik-zafiyeti,zitadel,2026-09-25 10:16:43.576185
-tr-26-1175-docmost-gvenlik-bildirimi-,docmost,2026-09-25 10:14:40.310376
-tr-26-1174-apache-airflowqpid-gvenlik-bildirimi,apache,2026-09-25 10:13:20.410194
-tr-26-1173-wordpress-eklenti-gvenlik-bildirimi,wordpress,2026-09-25 10:09:48.324881
