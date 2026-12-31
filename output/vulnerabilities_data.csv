@@ -1,4 +1,7 @@
 Başlık,Etiketler,Tarih
+tr-26-1836-ffmpeg-gvenlik-zafiyeti,ffmpeg,2026-12-30 07:27:00.576655
+tr-26-1835-draytek-oklu-rn-gvenlik-zafiyeti,draytek,2026-12-30 07:24:25.598313
+tr-26-1834-linux-kernel-gvenlik-bildirimi,kernel,2026-12-30 07:18:13.26692
 tr-26-1831-wireshark-gvenlik-zafiyeti,smpp,2026-12-29 07:40:24.455783
 tr-26-1830-openssh-gvenlik-bildirimi,openssh,2026-12-29 07:37:22.385025
 tr-26-1829-mcp-typescript-sdk-gvenlik-zafiyeti,typescript,2026-12-29 07:31:27.610349
@@ -457,11 +460,3 @@ tr-26-1237-apache-http-server-gvenlik-bildirimi,apache,2026-10-02 07:40:26.41049
 tr-26-1236-red-hat-keycloak-gvenlik-bildirimi,keycloak,2026-10-02 07:37:54.453758
 tr-26-1235-cpanel-whm-mass-modify-accountsmultilang-adminbin-gvenlik-bildirimi,whm,2026-10-02 07:35:31.959991
 tr-26-1234-ghost-platformu-gvenlik-bildirimi,ghost,2026-10-02 07:27:38.761501
-tr-26-1233-anthropic-claude-gvenlik-bildirimi,claude,2026-10-01 08:18:19.002021
-tr-26-1232-asus-oklu-rn-gvenlik-bildirimi-,asus,2026-10-01 08:08:18.681278
-tr-26-1231-cato-networks-sdp-client-gvenlik-bildirimi,cato,2026-10-01 08:01:27.308758
-tr-26-1230-deno-runtime-gvenlik-zafiyeti,deno,2026-10-01 07:42:03.663127
-tr-26-1229-misp-gvenlik-zafiyeti,misp,2026-10-01 07:40:15.811757
-tr-26-1228-openclaw-gvenlik-bildirimi,openclaw,2026-10-01 07:38:20.67105
-tr-26-1227-kiteworks-oklu-bileen-gvenlik-zafiyeti,kiteworks,2026-10-01 07:36:00.913496
-tr-26-1226-jetbrains-oklu-rn-gvenlik-bildirimi,jetbrains,2026-10-01 07:29:39.517676
